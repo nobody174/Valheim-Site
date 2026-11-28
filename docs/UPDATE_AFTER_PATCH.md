@@ -9,7 +9,7 @@ You need: the game installed (`D:\SteamLibrary\steamapps\common\Valheim`), Pytho
 explicitly with `-I`:
 
 ```
-PY="C:/Users/Vartd/AppData/Local/Programs/Python/Python312/python.exe"
+PY="python"
 ```
 
 ## 0. Has the game updated?

@@ -74,3 +74,8 @@ npm run qa         # after a build: axe, tap targets, tiny text, console errors 
 - Acceptance criteria in the phase file are checked off, with notes on anything not met
 - ROADMAP status table updated
 - Any new data has `source` and `verified` set, and `docs/DATA_SOURCES.md` is up to date
+
+## Dev Support Folder
+The general Dev Support Folder (private repo `nobody174/personal-dev-support-folder`; its location on the PC is in the global CLAUDE.md).
+Pick roles from the task using `08-meta-ai-roles/`, and write reusable findings back to that folder.
+Planning lives in `docs/ROADMAP.md` (status table) and `docs/phases/`; there is no separate BACKLOG or CHANGELOG.
